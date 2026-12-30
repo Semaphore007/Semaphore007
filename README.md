@@ -94,10 +94,9 @@ Computer Science undergraduate passionate about building intelligent application
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Semaphore007&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950" alt="GitHub Stats"/>
 
-
 <br/><br/>
 
-<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=Semaphore007&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=3fb950&currStreakLabel=bc8cff" alt="GitHub Streak"/>
+<img width="75%" src="https://streak-stats.demolab.com/?user=Semaphore007&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=3fb950&currStreakLabel=bc8cff" alt="GitHub Streak"/>
 
 </div>
 
